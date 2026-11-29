@@ -476,9 +476,10 @@ p {
   right: var(--edge);
   width: min(32vw, 460px);
   height: auto;
-  transform: translateY(-50%);
+  /* Centred with `translate`, so `rise` can own `transform`; timed with .hero-deck. */
+  translate: 0 -50%;
   pointer-events: none;
-  transition: opacity 1s var(--ease);
+  animation: rise 1.1s var(--ease) 0.45s both;
 }
 
 .hero-art .stop-a {
