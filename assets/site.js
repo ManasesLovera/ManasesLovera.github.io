@@ -194,6 +194,28 @@ for (const dialog of document.querySelectorAll("dialog.modal")) {
   dialog.addEventListener("click", (event) => event.target === dialog && dialog.close());
 }
 
+// Modal galleries: arrows step one screenshot. Without JS the track still scrolls and snaps.
+for (const gallery of document.querySelectorAll(".gallery")) {
+  const track = gallery.querySelector(".gallery-track");
+  const arrows = gallery.querySelectorAll(".gallery-arrow");
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth - 1;
+    arrows[0].disabled = track.scrollLeft <= 1;
+    arrows[1].disabled = track.scrollLeft >= max;
+  };
+  for (const arrow of arrows) {
+    arrow.hidden = false;
+    arrow.addEventListener("click", () => {
+      const step = track.firstElementChild.offsetWidth + parseFloat(getComputedStyle(track).columnGap);
+      track.scrollBy({ left: step * Number(arrow.dataset.dir), behavior: reducedMotion ? "auto" : "smooth" });
+    });
+  }
+  track.addEventListener("scroll", update, { passive: true });
+  if ("ResizeObserver" in window) new ResizeObserver(update).observe(track);
+  update();
+  gallery.classList.add("ready");
+}
+
 // Carousels: one copy of the cards is appended so the row loops seamlessly. Copies still
 // open the same modals or links on click but stay out of the tab order and accessibility
 // tree. A data-media query limits a carousel to matching screens; elsewhere it stays a grid.

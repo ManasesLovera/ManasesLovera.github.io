@@ -1266,7 +1266,8 @@ p {
   position: relative;
 }
 
-.carousel-arrow {
+.carousel-arrow,
+.gallery-arrow {
   position: absolute;
   top: 50%;
   z-index: 2;
@@ -1295,12 +1296,14 @@ p {
   right: 4px;
 }
 
-.carousel-arrow:hover {
+.carousel-arrow:hover,
+.gallery-arrow:hover:not(:disabled) {
   border-color: var(--muted);
   background: var(--bg-raised);
 }
 
-.carousel-arrow[hidden] {
+.carousel-arrow[hidden],
+.gallery-arrow[hidden] {
   display: none;
 }
 
@@ -1340,6 +1343,55 @@ p {
 }
 
 /* Project modal */
+
+.gallery {
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.gallery-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  border-radius: 10px;
+}
+
+/* With arrows available the scrollbar is just noise; without JS it is the mouse's way through. */
+.gallery.ready .gallery-track {
+  scrollbar-width: none;
+}
+
+.gallery.ready .gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery .gallery-track > .shot {
+  flex: 0 0 100%;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.gallery-phones .gallery-track > .shot {
+  flex-basis: calc((100% - 24px) / 3);
+  aspect-ratio: 390 / 844;
+}
+
+.gallery-prev {
+  left: 8px;
+}
+
+.gallery-next {
+  right: 8px;
+}
+
+.gallery-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
 
 body:has(.modal[open]) {
   overflow: hidden;
@@ -1939,6 +1991,10 @@ body:has(.modal[open]) {
 
   .modal-body {
     padding: 16px 16px 20px;
+  }
+
+  .gallery-phones .gallery-track > .shot {
+    flex-basis: 62%;
   }
 
   .org {

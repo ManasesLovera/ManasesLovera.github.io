@@ -334,8 +334,8 @@
                         <div class="card-body">
                             <h3><button class="card-open" type="button" commandfor="p-planboard" command="show-modal"
                                     aria-haspopup="dialog">Planboard</button></h3>
-                            <p>School curriculum planning where AI assistants follow the same permissions as
-                                people.</p>
+                            <p>School planning, classes, attendance and chat, where AI assistants follow the same
+                                permissions as people.</p>
                             <p class="card-note">Private · in production</p>
                         </div>
                     </article>
@@ -391,6 +391,19 @@
                                 rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
+                    <article class="card">
+                        <figure class="shot">
+                            <img src="assets/img/pump-journal.webp" width="1440" height="810" loading="lazy"
+                                alt="Pump Journal home, power pumping timer and insights screens on iPhone" />
+                        </figure>
+                        <div class="card-body">
+                            <h3><button class="card-open" type="button" commandfor="p-pump-journal"
+                                    command="show-modal" aria-haspopup="dialog">Pump Journal</button></h3>
+                            <p>A local-first iOS app for tracking breast-milk pumping.</p>
+                            <a class="card-ext" href="https://github.com/ManasesLovera/pump-journal" target="_blank"
+                                rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
                 </div>
                 <button class="carousel-arrow carousel-prev" type="button" data-dir="-1" aria-label="Move projects left" hidden><span aria-hidden="true">←</span></button>
                 <button class="carousel-arrow carousel-next" type="button" data-dir="1" aria-label="Move projects right" hidden><span aria-hidden="true">→</span></button>
@@ -403,18 +416,47 @@
                     <div class="modal-body">
                         <button class="modal-close" type="button" commandfor="p-planboard" command="close"
                             aria-label="Close">×</button>
-                        <figure class="shot">
-                            <img src="assets/img/planboard.png" width="1648" height="927" loading="lazy" alt="" />
-                        </figure>
+                        <div class="gallery">
+                            <div class="gallery-track" role="region" aria-label="Planboard screenshots" tabindex="0">
+                                <figure class="shot">
+                                    <img src="assets/img/planboard-class.webp" width="1440" height="810"
+                                        loading="lazy" alt="Teacher's class page, ready to publish to students" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/planboard-assistant.webp" width="1440" height="810"
+                                        loading="lazy" alt="Planboard assistant drafting a three-week fractions unit" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/planboard-lesson-plan.webp" width="1440" height="810"
+                                        loading="lazy" alt="Class page with the lesson plan tab open" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/planboard-schedule.webp" width="1440" height="810"
+                                        loading="lazy" alt="Weekly schedule grid of a teacher's classes" />
+                                </figure>
+                            </div>
+                            <button class="gallery-arrow gallery-prev" type="button" data-dir="-1"
+                                aria-label="Previous screenshot" hidden><span aria-hidden="true">←</span></button>
+                            <button class="gallery-arrow gallery-next" type="button" data-dir="1"
+                                aria-label="Next screenshot" hidden><span aria-hidden="true">→</span></button>
+                        </div>
                         <p class="tags"><span>Next.js</span><span>Postgres</span><span>MCP</span><span
                                 class="tag-private">Private · in production</span></p>
                         <h3 id="p-planboard-title">Planboard</h3>
-                        <p>A curriculum planning platform built for WELEEC, a private school. Teachers edit weekly
-                            plans in a real editor instead of spreadsheets, exports land on the school's own .xlsx and
-                            .docx templates, and an MCP server lets AI assistants work under the same permissions as
-                            people.</p>
-                        <p><strong>Six roles</strong>: admin, teacher, academic supervisor, viewer, floor coordinator
-                            and parent, each with its own permissions, enforced for humans and AI assistants alike.</p>
+                        <p>A curriculum planning and school platform built for WELEEC, a private school. Teachers
+                            edit weekly plans in a real editor instead of spreadsheets, exports land on the school's
+                            own .xlsx and .docx templates and sync to Google Drive, and an MCP server lets AI
+                            assistants work under the same permissions as people.</p>
+                        <p><strong>For students</strong>: a classroom-style portal with their subjects, published
+                            classes, homework hand-in and a chat per subject. Teachers run quizzes at the students'
+                            own pace or live on the projector with a leaderboard, and grades go straight into the
+                            gradebook.</p>
+                        <p><strong>For the school</strong>: daily and per-class attendance with monthly statistics,
+                            a school chat with a staff room and a family chat for parents, and an in-app assistant
+                            that drafts plans with the school's context.</p>
+                        <p><strong>Eight roles</strong>: admin, teacher, academic supervisor, viewer, floor
+                            coordinator, substitute, parent and student, each with its own permissions, enforced for
+                            humans and AI assistants alike.</p>
                     </div>
                 </dialog>
                 <dialog class="modal" id="p-scrumforge" aria-labelledby="p-scrumforge-title" closedby="any">
@@ -476,6 +518,44 @@
                         <p>A mobile-first, AI-native personal finance app with a built-in AI assistant, built with
                             FastAPI, Next.js, PostgreSQL and Docker.</p>
                         <a class="btn btn-primary" href="https://github.com/ManasesLovera/talk-budget" target="_blank"
+                            rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </dialog>
+                <dialog class="modal" id="p-pump-journal" aria-labelledby="p-pump-journal-title" closedby="any">
+                    <div class="modal-body">
+                        <button class="modal-close" type="button" commandfor="p-pump-journal" command="close"
+                            aria-label="Close">×</button>
+                        <div class="gallery gallery-phones">
+                            <div class="gallery-track" role="region" aria-label="Pump Journal screenshots" tabindex="0">
+                                <figure class="shot">
+                                    <img src="assets/img/pump-journal-home.webp" width="390" height="844"
+                                        loading="lazy" alt="Home screen with today's volume, sessions and next reminder" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/pump-journal-session.webp" width="390" height="844"
+                                        loading="lazy" alt="Pumping session stopwatch with side selection" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/pump-journal-power.webp" width="390" height="844"
+                                        loading="lazy" alt="Power pumping routine timer in its first pumping phase" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/pump-journal-insights.webp" width="390" height="844"
+                                        loading="lazy" alt="Insights with today's overview and the last seven days" />
+                                </figure>
+                            </div>
+                            <button class="gallery-arrow gallery-prev" type="button" data-dir="-1"
+                                aria-label="Previous screenshot" hidden><span aria-hidden="true">←</span></button>
+                            <button class="gallery-arrow gallery-next" type="button" data-dir="1"
+                                aria-label="Next screenshot" hidden><span aria-hidden="true">→</span></button>
+                        </div>
+                        <p class="tags"><span>React Native</span><span>Expo</span><span>SQLite</span></p>
+                        <h3 id="p-pump-journal-title">Pump Journal</h3>
+                        <p>An iOS-first app for logging breast-milk pumping sessions: a stopwatch with pause and
+                            resume, guided power-pumping routines with haptic cues, a reminder after each session, and
+                            daily and weekly insights. It is local-first: everything stays on the phone in SQLite, with
+                            no account or backend.</p>
+                        <a class="btn btn-primary" href="https://github.com/ManasesLovera/pump-journal" target="_blank"
                             rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </dialog>
@@ -679,7 +759,7 @@
                             </div>
                             <div>
                                 <dt>Frontend</dt>
-                                <dd><span>React</span><span>Next.js</span></dd>
+                                <dd><span>React</span><span>Next.js</span><span>React Native</span></dd>
                             </div>
                             <div>
                                 <dt>Backend</dt>
