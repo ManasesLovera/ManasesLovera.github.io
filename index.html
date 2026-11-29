@@ -341,8 +341,8 @@
                     </article>
                     <article class="card">
                         <figure class="shot">
-                            <img src="assets/img/scrumforge.png" width="1916" height="1078" loading="lazy"
-                                alt="scrumforge terminal board with tasks across backlog, review and done columns" />
+                            <img src="assets/img/scrumforge-board.webp" width="1440" height="810" loading="lazy"
+                                alt="scrumforge web sprint board with tasks across to do, in progress, review and done" />
                         </figure>
                         <div class="card-body">
                             <h3><button class="card-open" type="button" commandfor="p-scrumforge"
@@ -463,14 +463,34 @@
                     <div class="modal-body">
                         <button class="modal-close" type="button" commandfor="p-scrumforge" command="close"
                             aria-label="Close">×</button>
-                        <figure class="shot">
-                            <img src="assets/img/scrumforge.png" width="1916" height="1078" loading="lazy" alt="" />
-                        </figure>
-                        <p class="tags"><span>Rust</span><span>AI agents</span><span>TUI</span></p>
+                        <div class="gallery">
+                            <div class="gallery-track" role="region" aria-label="scrumforge screenshots" tabindex="0">
+                                <figure class="shot">
+                                    <img src="assets/img/scrumforge-board.webp" width="1440" height="810"
+                                        loading="lazy" alt="Sprint board with tasks assigned to developer and reviewer agents" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/scrumforge-spec.webp" width="1440" height="810"
+                                        loading="lazy" alt="Spec page with requirements, the spec and its delivery plan" />
+                                </figure>
+                                <figure class="shot">
+                                    <img src="assets/img/scrumforge-backlog.webp" width="1440" height="810"
+                                        loading="lazy" alt="Product backlog with tasks ready to move into a sprint" />
+                                </figure>
+                            </div>
+                            <button class="gallery-arrow gallery-prev" type="button" data-dir="-1"
+                                aria-label="Previous screenshot" hidden><span aria-hidden="true">←</span></button>
+                            <button class="gallery-arrow gallery-next" type="button" data-dir="1"
+                                aria-label="Next screenshot" hidden><span aria-hidden="true">→</span></button>
+                        </div>
+                        <p class="tags"><span>Rust</span><span>AI agents</span><span>Axum</span><span>SQLite</span></p>
                         <h3 id="p-scrumforge-title">scrumforge</h3>
-                        <p>An orchestrator for running several coding agents on one project. Agents play scrum master,
-                            developer and reviewer; developers work in isolated git worktrees and open pull requests,
-                            and reviewers merge or send work back.</p>
+                        <p>An orchestrator that runs a team of coding agents across several repositories. You act as
+                            product owner; agents play scrum master, spec planner, developer and reviewer. Developers
+                            work in isolated git worktrees and open pull requests, and reviewers merge or send work
+                            back.</p>
+                        <p>Each project runs as Scrum or spec-driven development, and the same store drives a web
+                            UI, a terminal UI and a CLI.</p>
                         <a class="btn btn-primary" href="https://github.com/ManasesLovera/scrumforge" target="_blank"
                             rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
