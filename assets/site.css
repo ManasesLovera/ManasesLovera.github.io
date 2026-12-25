@@ -1243,6 +1243,11 @@ p {
   color: var(--accent);
 }
 
+/* Only the note takes the free space, so a link under it stays close. */
+.card-note + .card-ext {
+  margin-top: 0;
+}
+
 /* One row that scrolls natively (swipe, trackpad, keyboard); site.js adds a slow, looping
    autoscroll on top. Vertical padding keeps the hover lift from being clipped. Lab joins
    in on small screens only (see the 650px query). */
